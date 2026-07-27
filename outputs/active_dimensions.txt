@@ -1,0 +1,36 @@
+Total latent dimensions: 32
+Active threshold: 0.01
+Active dimensions: 32/32
+
+Dimension 1: 0.765455, active
+Dimension 2: 1.031254, active
+Dimension 3: 0.887558, active
+Dimension 4: 1.995596, active
+Dimension 5: 1.670338, active
+Dimension 6: 1.836631, active
+Dimension 7: 0.833971, active
+Dimension 8: 1.655599, active
+Dimension 9: 0.957205, active
+Dimension 10: 1.318803, active
+Dimension 11: 0.935682, active
+Dimension 12: 1.206907, active
+Dimension 13: 1.410924, active
+Dimension 14: 1.899477, active
+Dimension 15: 1.507851, active
+Dimension 16: 1.646858, active
+Dimension 17: 0.930681, active
+Dimension 18: 1.225842, active
+Dimension 19: 2.812634, active
+Dimension 20: 1.442653, active
+Dimension 21: 1.013351, active
+Dimension 22: 1.403872, active
+Dimension 23: 1.451222, active
+Dimension 24: 1.398632, active
+Dimension 25: 1.200694, active
+Dimension 26: 2.239644, active
+Dimension 27: 1.298984, active
+Dimension 28: 1.715250, active
+Dimension 29: 1.089128, active
+Dimension 30: 1.465500, active
+Dimension 31: 1.027465, active
+Dimension 32: 1.233297, active
